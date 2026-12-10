@@ -66,11 +66,7 @@ Backend that compares a planned route with a safe detour during heavy rain, usin
 ![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-```mermaid
-flowchart LR
-    A[Weather and public data] --> B[(PostgreSQL + PostGIS)]
-    B --> C[Routing engine] --> D[FastAPI] --> E[Web panel]
-```
+<sub><code>Weather and public data → PostgreSQL + PostGIS → routing engine → FastAPI → web panel</code></sub>
 
 <br>
 
