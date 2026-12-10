@@ -2,10 +2,9 @@
   <img src="assets/profile-banner.png" alt="Leonardo Damaceno - Python Developer" width="100%">
 </p>
 
-# Leonardo Damaceno
-**Python Developer | Backend & Data Engineering**
+## About
 
-I build Python projects focused on APIs, databases and data processing, including geospatial data and public data sources. I am looking for an internship or junior opportunity in backend or data engineering.
+I develop Python projects focused on backend systems, APIs, databases and data processing, including geospatial applications.
 
 <br>
 
